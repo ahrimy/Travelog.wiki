@@ -1,5 +1,3 @@
-# Travelog 🌍
-
 ## 🗂 프로젝트 상세
 
 ### 💡 [기획서](https://docs.google.com/presentation/d/1R22vsmH19v6aQnsikAYfo-HJzKg7t0-XDUWnD1nFB5o/edit?usp=sharing) 
