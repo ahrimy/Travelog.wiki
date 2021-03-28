@@ -8,4 +8,4 @@
 ### 📜 시나리오
 - [시나리오 v1](https://docs.google.com/spreadsheets/d/1HbEZJmd7nBkMqyNTTV8ERF6CPQ7G34MvTMi_rlBQIr8/edit#gid=1109556095)
 
-### 📱 개발 진행 상황
+## 📱 개발 진행 상황
