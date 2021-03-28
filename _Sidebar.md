@@ -11,9 +11,9 @@
 <details>
   <summary><b> 🏃‍♂️🏃‍♀️ 개발 진행 상황 </b></summary>
   <ul>
-    <li><a href=''>Week 1</a></li>
-    <li><a href=''>Week 2</a></li>
-    <li><a href=''>Week 3</a></li>
-    <li><a href=''>Week 4</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-1-Progress'>Week 1</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-2-Progress'>Week 2</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-3-Progress'>Week 3</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-4-Progress'>Week 4</a></li>
   </ul>
 </details>
