@@ -6,6 +6,6 @@
 - [version 2](https://www.figma.com/file/3Q5JEVhMo3v1nT5wtvyEUB/%EB%AA%A8%EB%B0%94%EC%9D%BCSW%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4?node-id=221%3A453)
 
 ### 📜 시나리오
-- [시나리오 v1](https://docs.google.com/spreadsheets/d/1HbEZJmd7nBkMqyNTTV8ERF6CPQ7G34MvTMi_rlBQIr8/edit#gid=1109556095)
+- [version 1](https://docs.google.com/spreadsheets/d/1HbEZJmd7nBkMqyNTTV8ERF6CPQ7G34MvTMi_rlBQIr8/edit#gid=1109556095)
 
 ## 📱 개발 진행 상황
