@@ -6,20 +6,14 @@
 ### 📜 시나리오
 - [version 1](https://docs.google.com/spreadsheets/d/1HbEZJmd7nBkMqyNTTV8ERF6CPQ7G34MvTMi_rlBQIr8/edit#gid=1109556095)
 
-### 📱 개발 진행 상황
-- [Week 1]()
-- [Week 2]()
-- [Week 3]()
-- [Week 4]()
-- [Week 5]()
-- [Week 6]()
-- [Week 7]()
-- [Week 8]()
-- [Week 9]()
-- [Week 10]()
-- [Week 11]()
-- [Week 12]()
-- [Week 13]()
-- [Week 14]()
-- [Week 15]()
-- [Week 16]()
+<hr/>
+
+<details>
+  <summary><b> 개발 진행 상황 </b></summary>
+  <ul>
+    <li><a href=''>Week 1</a></li>
+    <li><a href=''>Week 2</a></li>
+    <li><a href=''>Week 3</a></li>
+    <li><a href=''>Week 4</a></li>
+  </ul>
+</details>
