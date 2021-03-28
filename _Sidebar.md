@@ -8,7 +8,7 @@
 
 <hr/>
 
-<details>
+<details open>
   <summary><b> 🏃‍♂️🏃‍♀️ 개발 진행 상황 </b></summary>
   <ul>
     <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-1-Progress'>Week 1</a></li>
