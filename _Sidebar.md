@@ -16,11 +16,11 @@
     <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-2-Progress'>Week 2</a></li>
     <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-3-Progress'>Week 3</a></li>
     <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-4-Progress'>Week 4</a></li>
-    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-4-Progress'>Week 4</a></li>
-    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-4-Progress'>Week 4</a></li>
-    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-4-Progress'>Week 4</a></li>
-    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-4-Progress'>Week 4</a></li>
-    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-4-Progress'>Week 4</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-5-Progress'>Week 5</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-6-Progress'>Week 6</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-7-Progress'>Week 7</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-8-Progress'>Week 8</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-9-Progress'>Week 9</a></li>
 
   </ul>
 </details>
