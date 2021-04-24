@@ -21,6 +21,13 @@
     <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-7-Progress'>Week 7</a></li>
     <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-8-Progress'>Week 8</a></li>
     <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-9-Progress'>Week 9</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-10-Progress'>Week 10</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-11-Progress'>Week 11</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-12-Progress'>Week 12</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-13-Progress'>Week 13</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-14-Progress'>Week 14</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-15-Progress'>Week 15</a></li>
+    <li><a href='https://github.com/ahrimy/Travelog/wiki/Week-16-Progress'>Week 16</a></li>
 
   </ul>
 </details>
