@@ -32,11 +32,11 @@ const PostDetails = {
       },
     },
     likes: "좋아요 수",
-    likeUsers: ["좋아요 한 사용자 usename"],
+    likeUsers: ["좋아요 한 사용자 username"],
     comments: "댓글 수",
     createdAt: "생성된 시간",
     updatedAt: "수정된 시간",
-    wirter: "작성자",
+    writer: "작성자",
   },
 };
 
@@ -69,3 +69,46 @@ const PostComments = {
 - `StarredList` : createdAt 기준으로 최신순
 - `StarredMap` : Location 기준으로 선택 => 해당 Location 내의 Post 중에서 createdAt 기준으로 최신순
 - 우선은 전체 데이터 다 불러오도록 => 이후에 filter 조건 걸어서 데이터 나눠서 가져올 수 있도록한다
+
+## Model 형식
+```swift
+class PostOverview {
+  var id:String
+  var image: UIImage
+  var date: Date 
+  var createdAt: Date 
+  var coordinate: CLLocation
+  var likes: Int
+  var comments: Int
+  var writer: String
+}
+
+class PostDetail {
+  var id:String
+  var images: [UIImage]
+  var date: Date 
+  var createdAt: Date 
+  var updatedAt: Date
+  var location: Location
+  var likes: Int
+  var likeUsers: [String]
+  var comments: Int
+  var writer: String
+}
+
+class Location{
+  var name: String
+  var address: String
+  var postalCode: String
+  var country: String
+  var coordinate: CLLocation
+}
+
+class Comment{
+  var id: String
+  var text: String
+  var createdAt: Date
+  var updatedAt: Date
+  var parent: String // 대댓글을 체크하기 위함 (이렇게 하는게 맞을까....)
+}
+```
