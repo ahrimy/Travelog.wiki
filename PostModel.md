@@ -61,3 +61,11 @@ const PostComments = {
 };
 
 ```
+
+## 고려사항
+- PostComments 를 따로 저장할지 or PostDetail 에 포함 시킬지
+- `MyPostList` : date 기준으로 최신순
+- `MyPostMap` : Location 기준으로 선택 => 해당 Location 내의 Post 중에서 date 기준으로 최신순
+- `StarredList` : createdAt 기준으로 최신순
+- `StarredMap` : Location 기준으로 선택 => 해당 Location 내의 Post 중에서 createdAt 기준으로 최신순
+- 우선은 전체 데이터 다 불러오도록 => 이후에 filter 조건 걸어서 데이터 나눠서 가져올 수 있도록한다
