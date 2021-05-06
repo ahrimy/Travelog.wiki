@@ -12,3 +12,7 @@ const Users = {
   },
 };
 ```
+
+## 고려사항
+- User 관련 사항은 추후에 개발 예정
+  - 우선은 Starred 페이지에서는 `wirter != "자신의username"`인 모든 데이터 가져오도록 (?)
