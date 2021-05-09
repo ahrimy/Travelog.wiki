@@ -107,6 +107,7 @@ class Location{
 class Comment{
   var id: String
   var text: String
+  var writer: String
   var createdAt: Date
   var updatedAt: Date
   var parent: String // 대댓글을 체크하기 위함 (이렇게 하는게 맞을까....)
