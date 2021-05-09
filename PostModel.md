@@ -13,6 +13,7 @@ const PostOverviews = {
     comments: "댓글 수",
     createdAt: "생성된 시간",
     wirter: "작성자",
+    isPublic: "공개여부"
   },
 };
 
@@ -37,6 +38,7 @@ const PostDetails = {
     createdAt: "생성된 시간",
     updatedAt: "수정된 시간",
     writer: "작성자",
+    isPublic: "공개여부"
   },
 };
 
@@ -81,6 +83,7 @@ class PostOverview {
   var likes: Int
   var comments: Int
   var writer: String
+  var isPublic: Bool
 }
 
 class PostDetail {
@@ -94,6 +97,7 @@ class PostDetail {
   var likeUsers: [String]
   var comments: Int
   var writer: String
+  var isPublic: Bool
 }
 
 class Location{
