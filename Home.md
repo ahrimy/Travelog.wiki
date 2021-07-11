@@ -8,7 +8,7 @@
 | <img src = "https://avatars.githubusercontent.com/u/62419355?s=460&v=4" width="200px">  | <img src = "https://avatars0.githubusercontent.com/u/26592306?s=460&u=12c2f85d0b279cbf56d86c42b2b04a02be35f341&v=4" width="200px">    | 
 | **[@KangYena](https://github.com/KangYena)** | **[@ahrimy](https://github.com/ahrimy)** | 
 
-<u>2021/03/04 ~ </u>
+<u>2021/03/04 ~ 2021/06/10</u>
 
 
 _모바일 SW 프로젝트_
